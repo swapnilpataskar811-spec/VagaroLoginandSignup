@@ -1,0 +1,8 @@
+
+🔍 TABLE 3: UI vs Calculated Comparison
+---------------------------------------------------------------------------------------------
+Employee             | UI Gross Pay | Calc Gross Pay | Difference | Status
+---------------------------------------------------------------------------------------------
+Diya Dashlani        | $1250.00       | $1250.00       | 0.00      | MATCH
+Kuldip Sathvara      | $3512.50       | $3512.50       | 0.00      | MATCH
+Yash Mathukiya       | $1700.00       | $1700.00       | 0.00      | MATCH
